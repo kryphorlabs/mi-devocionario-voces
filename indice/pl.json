@@ -1,0 +1,231 @@
+{
+ "idioma": "pl",
+ "paquetes": {
+  "basico": {
+   "archivo": "pl-basico-c5c4f6ea.zip",
+   "bytes": 7613458,
+   "audios": 262
+  },
+  "difuntos": {
+   "archivo": "pl-difuntos-e77599fb.zip",
+   "bytes": 3851294,
+   "audios": 120
+  },
+  "navidad": {
+   "archivo": "pl-navidad-56884db3.zip",
+   "bytes": 3447946,
+   "audios": 66
+  },
+  "novena-benditas-almas": {
+   "archivo": "pl-novena-benditas-almas-3e2c15b1.zip",
+   "bytes": 15902914,
+   "audios": 170
+  },
+  "novena-cristo-crucificado": {
+   "archivo": "pl-novena-cristo-crucificado-2a0ceb95.zip",
+   "bytes": 11965166,
+   "audios": 152
+  },
+  "novena-cristo-rey": {
+   "archivo": "pl-novena-cristo-rey-94caa173.zip",
+   "bytes": 8955374,
+   "audios": 152
+  },
+  "novena-cure-ars": {
+   "archivo": "pl-novena-cure-ars-23aab6f2.zip",
+   "bytes": 49534,
+   "audios": 4
+  },
+  "novena-divina-misericordia": {
+   "archivo": "pl-novena-divina-misericordia-995f6c31.zip",
+   "bytes": 9640994,
+   "audios": 134
+  },
+  "novena-divino-nino": {
+   "archivo": "pl-novena-divino-nino-e14d3f7d.zip",
+   "bytes": 24202,
+   "audios": 2
+  },
+  "novena-espiritu-santo": {
+   "archivo": "pl-novena-espiritu-santo-cfd0f273.zip",
+   "bytes": 10798694,
+   "audios": 152
+  },
+  "novena-heiliger-martin": {
+   "archivo": "pl-novena-heiliger-martin-ee008cd0.zip",
+   "bytes": 71986,
+   "audios": 6
+  },
+  "novena-inmaculada-concepcion": {
+   "archivo": "pl-novena-inmaculada-concepcion-9c1e6705.zip",
+   "bytes": 8834726,
+   "audios": 144
+  },
+  "novena-jan-pawel-ii": {
+   "archivo": "pl-novena-jan-pawel-ii-e1261e8f.zip",
+   "bytes": 3754246,
+   "audios": 92
+  },
+  "novena-kamenita-vrata": {
+   "archivo": "pl-novena-kamenita-vrata-c4e3170d.zip",
+   "bytes": 106534,
+   "audios": 8
+  },
+  "novena-mar-charbel": {
+   "archivo": "pl-novena-mar-charbel-17760547.zip",
+   "bytes": 49534,
+   "audios": 4
+  },
+  "novena-mare-deu-montserrat": {
+   "archivo": "pl-novena-mare-deu-montserrat-f61252fb.zip",
+   "bytes": 128554,
+   "audios": 10
+  },
+  "novena-matka-boza-czestochowska": {
+   "archivo": "pl-novena-matka-boza-czestochowska-c33306fc.zip",
+   "bytes": 4039106,
+   "audios": 94
+  },
+  "novena-nossa-senhora-aparecida": {
+   "archivo": "pl-novena-nossa-senhora-aparecida-4c4aec59.zip",
+   "bytes": 27802,
+   "audios": 2
+  },
+  "novena-padre-pio": {
+   "archivo": "pl-novena-padre-pio-a9759bee.zip",
+   "bytes": 73570,
+   "audios": 6
+  },
+  "novena-perpetuo-socorro": {
+   "archivo": "pl-novena-perpetuo-socorro-da0c52dd.zip",
+   "bytes": 8896202,
+   "audios": 150
+  },
+  "novena-pokrova": {
+   "archivo": "pl-novena-pokrova-669a81cd.zip",
+   "bytes": 23770,
+   "audios": 2
+  },
+  "novena-sagrado-corazon": {
+   "archivo": "pl-novena-sagrado-corazon-1886c49d.zip",
+   "bytes": 9233398,
+   "audios": 148
+  },
+  "novena-saint-patrick": {
+   "archivo": "pl-novena-saint-patrick-68e49dd9.zip",
+   "bytes": 76162,
+   "audios": 6
+  },
+  "novena-san-antonio": {
+   "archivo": "pl-novena-san-antonio-c9d01547.zip",
+   "bytes": 8739230,
+   "audios": 152
+  },
+  "novena-san-benito": {
+   "archivo": "pl-novena-san-benito-82c8b736.zip",
+   "bytes": 12466210,
+   "audios": 154
+  },
+  "novena-san-cayetano": {
+   "archivo": "pl-novena-san-cayetano-fe5fc6e8.zip",
+   "bytes": 28522,
+   "audios": 2
+  },
+  "novena-san-francisco": {
+   "archivo": "pl-novena-san-francisco-3c9061bc.zip",
+   "bytes": 8987314,
+   "audios": 150
+  },
+  "novena-san-jose": {
+   "archivo": "pl-novena-san-jose-31d31b96.zip",
+   "bytes": 10595614,
+   "audios": 152
+  },
+  "novena-san-judas-tadeo": {
+   "archivo": "pl-novena-san-judas-tadeo-ffe19e59.zip",
+   "bytes": 10437582,
+   "audios": 152
+  },
+  "novena-san-miguel": {
+   "archivo": "pl-novena-san-miguel-c623479e.zip",
+   "bytes": 12319942,
+   "audios": 152
+  },
+  "novena-santa-rita": {
+   "archivo": "pl-novena-santa-rita-bdc3c252.zip",
+   "bytes": 9035174,
+   "audios": 152
+  },
+  "novena-santa-rosa-lima": {
+   "archivo": "pl-novena-santa-rosa-lima-3ad286a3.zip",
+   "bytes": 28378,
+   "audios": 2
+  },
+  "novena-santa-teresita": {
+   "archivo": "pl-novena-santa-teresita-b5e542af.zip",
+   "bytes": 8767058,
+   "audios": 150
+  },
+  "novena-santo-nino-cebu": {
+   "archivo": "pl-novena-santo-nino-cebu-f91dad5a.zip",
+   "bytes": 50974,
+   "audios": 4
+  },
+  "novena-sfantul-andrei": {
+   "archivo": "pl-novena-sfantul-andrei-4b094739.zip",
+   "bytes": 23338,
+   "audios": 2
+  },
+  "novena-svaty-vaclav": {
+   "archivo": "pl-novena-svaty-vaclav-10991712.zip",
+   "bytes": 52126,
+   "audios": 4
+  },
+  "novena-szent-istvan": {
+   "archivo": "pl-novena-szent-istvan-6ee02d35.zip",
+   "bytes": 23914,
+   "audios": 2
+  },
+  "novena-virgen-altagracia": {
+   "archivo": "pl-novena-virgen-altagracia-c7458ac1.zip",
+   "bytes": 51694,
+   "audios": 4
+  },
+  "novena-virgen-caridad-cobre": {
+   "archivo": "pl-novena-virgen-caridad-cobre-4ee11048.zip",
+   "bytes": 70690,
+   "audios": 6
+  },
+  "novena-virgen-carmen": {
+   "archivo": "pl-novena-virgen-carmen-f4c4eac7.zip",
+   "bytes": 12885146,
+   "audios": 154
+  },
+  "novena-virgen-coromoto": {
+   "archivo": "pl-novena-virgen-coromoto-d6ebc9b2.zip",
+   "bytes": 27658,
+   "audios": 2
+  },
+  "novena-virgen-fatima": {
+   "archivo": "pl-novena-virgen-fatima-1601aaaa.zip",
+   "bytes": 8842710,
+   "audios": 148
+  },
+  "novena-virgen-guadalupe": {
+   "archivo": "pl-novena-virgen-guadalupe-b8567ad8.zip",
+   "bytes": 9573514,
+   "audios": 150
+  },
+  "novena-virgen-lourdes": {
+   "archivo": "pl-novena-virgen-lourdes-2e4043e6.zip",
+   "bytes": 9145818,
+   "audios": 146
+  },
+  "novena-virgen-lujan": {
+   "archivo": "pl-novena-virgen-lujan-0a9f8532.zip",
+   "bytes": 28234,
+   "audios": 2
+  }
+ },
+ "version": "5cc34cee06"
+}
