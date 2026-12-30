@@ -2,9 +2,9 @@
  "idioma": "ca",
  "paquetes": {
   "basico": {
-   "archivo": "ca-basico-0f0a41b9.zip",
-   "bytes": 9071902,
-   "audios": 260
+   "archivo": "ca-basico-65f60e34.zip",
+   "bytes": 9516790,
+   "audios": 272
   },
   "difuntos": {
    "archivo": "ca-difuntos-7af1172d.zip",
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "c55435d7bc"
+ "version": "17cf3ed2db"
 }
