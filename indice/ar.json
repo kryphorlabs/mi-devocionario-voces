@@ -2,9 +2,9 @@
  "idioma": "ar",
  "paquetes": {
   "basico": {
-   "archivo": "ar-basico-13d189a0.zip",
-   "bytes": 8784910,
-   "audios": 260
+   "archivo": "ar-basico-b8111499.zip",
+   "bytes": 9194518,
+   "audios": 272
   },
   "difuntos": {
    "archivo": "ar-difuntos-8aa07239.zip",
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "2d454fd188"
+ "version": "5dd8bdb343"
 }
