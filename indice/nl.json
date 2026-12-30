@@ -2,9 +2,9 @@
  "idioma": "nl",
  "paquetes": {
   "basico": {
-   "archivo": "nl-basico-755b46fa.zip",
-   "bytes": 8417002,
-   "audios": 258
+   "archivo": "nl-basico-ecf55c00.zip",
+   "bytes": 8789458,
+   "audios": 270
   },
   "difuntos": {
    "archivo": "nl-difuntos-49a2d97d.zip",
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "0326f14ed5"
+ "version": "ed078ff29f"
 }
