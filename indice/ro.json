@@ -2,9 +2,9 @@
  "idioma": "ro",
  "paquetes": {
   "basico": {
-   "archivo": "ro-basico-3b7a8428.zip",
-   "bytes": 7934314,
-   "audios": 258
+   "archivo": "ro-basico-0c0765f2.zip",
+   "bytes": 8356018,
+   "audios": 270
   },
   "difuntos": {
    "archivo": "ro-difuntos-056f91aa.zip",
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "98024f27a4"
+ "version": "17c2c4086d"
 }
