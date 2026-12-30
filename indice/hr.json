@@ -2,9 +2,9 @@
  "idioma": "hr",
  "paquetes": {
   "basico": {
-   "archivo": "hr-basico-513ddc19.zip",
-   "bytes": 7395310,
-   "audios": 260
+   "archivo": "hr-basico-81007a3c.zip",
+   "bytes": 7779574,
+   "audios": 272
   },
   "difuntos": {
    "archivo": "hr-difuntos-12a9333f.zip",
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "3f32e43559"
+ "version": "efbe3461ad"
 }
