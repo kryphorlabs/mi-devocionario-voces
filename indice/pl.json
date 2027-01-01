@@ -2,8 +2,8 @@
  "idioma": "pl",
  "paquetes": {
   "basico": {
-   "archivo": "pl-basico-ea4280cf.zip",
-   "bytes": 7986346,
+   "archivo": "pl-basico-88904c42.zip",
+   "bytes": 7274418,
    "audios": 274
   },
   "difuntos": {
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "69071bd2d1"
+ "version": "6058ecc0fc"
 }
