@@ -2,8 +2,8 @@
  "idioma": "hu",
  "paquetes": {
   "basico": {
-   "archivo": "hu-basico-c6b2b316.zip",
-   "bytes": 8578054,
+   "archivo": "hu-basico-5a10ca57.zip",
+   "bytes": 7939094,
    "audios": 272
   },
   "difuntos": {
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "7dd29bb428"
+ "version": "e02305b8d8"
 }
