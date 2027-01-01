@@ -2,8 +2,8 @@
  "idioma": "fr",
  "paquetes": {
   "basico": {
-   "archivo": "fr-basico-22c8865d.zip",
-   "bytes": 7184854,
+   "archivo": "fr-basico-1f169611.zip",
+   "bytes": 6451102,
    "audios": 272
   },
   "difuntos": {
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "e51a7620e4"
+ "version": "683d71f1b3"
 }
