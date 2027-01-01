@@ -2,8 +2,8 @@
  "idioma": "la",
  "paquetes": {
   "basico": {
-   "archivo": "la-basico-b152ed83.zip",
-   "bytes": 8114098,
+   "archivo": "la-basico-a0b5ab96.zip",
+   "bytes": 7736458,
    "audios": 270
   },
   "difuntos": {
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "451d7dab73"
+ "version": "70bde0a1a0"
 }
