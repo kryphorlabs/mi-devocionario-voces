@@ -2,8 +2,8 @@
  "idioma": "cs",
  "paquetes": {
   "basico": {
-   "archivo": "cs-basico-25ce2215.zip",
-   "bytes": 7844662,
+   "archivo": "cs-basico-72d27a29.zip",
+   "bytes": 7062906,
    "audios": 272
   },
   "difuntos": {
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "7d19549973"
+ "version": "5c906f9325"
 }
