@@ -2,9 +2,9 @@
  "idioma": "la",
  "paquetes": {
   "basico": {
-   "archivo": "la-basico-a0b5ab96.zip",
-   "bytes": 7736458,
-   "audios": 270
+   "archivo": "la-basico-f84db19e.zip",
+   "bytes": 7843274,
+   "audios": 278
   },
   "difuntos": {
    "archivo": "la-difuntos-62d18eb0.zip",
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "70bde0a1a0"
+ "version": "171509eddd"
 }
