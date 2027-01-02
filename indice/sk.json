@@ -2,9 +2,9 @@
  "idioma": "sk",
  "paquetes": {
   "basico": {
-   "archivo": "sk-basico-017dbf6f.zip",
-   "bytes": 6880694,
-   "audios": 272
+   "archivo": "sk-basico-b7972f9d.zip",
+   "bytes": 6979014,
+   "audios": 280
   },
   "difuntos": {
    "archivo": "sk-difuntos-7ccfec4d.zip",
@@ -232,5 +232,5 @@
    "audios": 2
   }
  },
- "version": "b8a9ac9dbb"
+ "version": "a4c85a4383"
 }
