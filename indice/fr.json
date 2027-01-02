@@ -2,9 +2,9 @@
  "idioma": "fr",
  "paquetes": {
   "basico": {
-   "archivo": "fr-basico-1f169611.zip",
-   "bytes": 6451102,
-   "audios": 272
+   "archivo": "fr-basico-3f5d8d17.zip",
+   "bytes": 6541934,
+   "audios": 280
   },
   "difuntos": {
    "archivo": "fr-difuntos-9e089615.zip",
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "683d71f1b3"
+ "version": "94e05bd0da"
 }
