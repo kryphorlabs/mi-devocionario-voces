@@ -2,9 +2,9 @@
  "idioma": "uk",
  "paquetes": {
   "basico": {
-   "archivo": "uk-basico-056f398a.zip",
-   "bytes": 7510694,
-   "audios": 272
+   "archivo": "uk-basico-8d5f2ed4.zip",
+   "bytes": 7610454,
+   "audios": 280
   },
   "difuntos": {
    "archivo": "uk-difuntos-fd8258b2.zip",
@@ -227,5 +227,5 @@
    "audios": 2
   }
  },
- "version": "5aa51b6e7d"
+ "version": "6620effc60"
 }
